@@ -39,7 +39,7 @@ let inst = $('.click').prowl({
 
 **onClosing**
 
-Calls the passed function when the modal is closing(the time between the trigger to the time the animation finishes)
+Calls the passed function when the modal is closing (the time between the trigger to the time the animation finishes)
 
 ```Javascript
 let inst = $('.click').prowl({
