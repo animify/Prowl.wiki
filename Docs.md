@@ -11,3 +11,24 @@ Include the JS just before `</body>`
 ```html
 <script src="../dist/prowl.js"></script>
 ```
+
+Create the basic modal
+
+```html
+<a class="open">Open the modal</a>
+<div class="prowl">
+  <div class="prowl-overlay">
+	<div class="prowl-modal">
+		<h2>It's a modal!</h2>
+		<div class="button toggle">
+		    Close
+		</div>
+	</div>
+  </div>
+</div>
+```
+
+Initiate it based on what toggle you want to trigger the modal (we use the class `.open` from the html above)
+```Javascript
+$('.open').prowl()
+```
